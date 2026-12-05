@@ -1,0 +1,6 @@
+﻿WarehouseId,Name,MaxItems,CityId,Latitude,Longitude,ManagerId,ManagerSince
+1,مخزن القاهرة الرئيسي - Cairo Hub,12000,1,30.0444196,31.2357116,,
+2,Alexandria Port Warehouse,8000,2,31.2000924,29.9187387,,
+3,Riyadh Central Warehouse,15000,4,24.7135517,46.6752957,,
+4,Jeddah South Warehouse,5000,5,21.4858107,39.1925048,,
+5,Dubai Al Quoz Warehouse,9000,6,25.1414,55.2266,,

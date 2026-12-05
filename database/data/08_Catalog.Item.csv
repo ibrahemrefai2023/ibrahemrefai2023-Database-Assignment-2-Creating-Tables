@@ -1,0 +1,9 @@
+﻿ItemId,Title,Description,ConditionScore,Specifications,SellerId,InspectorId,CategoryId,WarehouseId,ListedAt,IsFeatured
+1,Toyota Corolla 2019 - فبريكا بالكامل,"Single owner, full service history at the dealer.",8,"{""brand"":""Toyota"",""model"":""Corolla"",""year"":2019,""mileageKm"":85000}",B1D00000-0000-4000-8000-000000000001,B1D00000-0000-4000-8000-000000000007,110,1,2026-11-20 10:00:00.000,1
+2,Hyundai Elantra 2021,"Low mileage, Riyadh registered.",9,"{""brand"":""Hyundai"",""model"":""Elantra"",""year"":2021,""mileageKm"":32000}",B1D00000-0000-4000-8000-000000000003,B1D00000-0000-4000-8000-000000000009,110,3,2026-11-22 09:30:00.000,0
+3,iPhone 14 Pro 256GB,,9,"{""storageGb"":256,""colour"":""Deep Purple"",""batteryHealth"":91}",B1D00000-0000-4000-8000-000000000002,B1D00000-0000-4000-8000-000000000008,210,1,2026-11-10 15:00:00.000,1
+4,Samsung Galaxy S23 Ultra,Box and charger included.,7,"{""storageGb"":512,""colour"":""Phantom Black""}",B1D00000-0000-4000-8000-000000000005,B1D00000-0000-4000-8000-00000000000A,210,5,2026-11-12 13:00:00.000,0
+5,Dell XPS 13 9315,,8,"{""cpu"":""Intel i7-1250U"",""ramGb"":16,""storageGb"":512}",B1D00000-0000-4000-8000-000000000004,B1D00000-0000-4000-8000-000000000009,220,3,2026-11-25 20:00:00.000,0
+6,دلة نحاس عثمانية أصلية,"Hand-made brass coffee pot, late 19th century.",6,"{""era"":""19th century"",""material"":""Brass"",""heightCm"":32}",B1D00000-0000-4000-8000-000000000006,B1D00000-0000-4000-8000-00000000000B,300,2,2026-11-18 12:00:00.000,0
+7,Kia Sportage 2018,,7,"{""brand"":""Kia"",""model"":""Sportage"",""year"":2018,""mileageKm"":110000}",B1D00000-0000-4000-8000-00000000000C,,110,,2026-12-03 08:00:00.000,0
+8,Mercedes-Benz C200 2016,"Panoramic roof, AMG line.",7,"{""brand"":""Mercedes-Benz"",""model"":""C200"",""year"":2016,""mileageKm"":140000}",B1D00000-0000-4000-8000-000000000005,B1D00000-0000-4000-8000-00000000000A,110,5,2026-10-01 10:00:00.000,1

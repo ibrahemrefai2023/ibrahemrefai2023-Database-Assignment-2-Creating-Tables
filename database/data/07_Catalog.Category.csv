@@ -1,0 +1,7 @@
+﻿CategoryId,NameEn,NameAr,CommissionRate,ParentCategoryId
+100,Vehicles,مركبات,5.00,
+200,Electronics,إلكترونيات,8.00,
+300,Antiques,تحف وأنتيكات,12.50,
+110,Cars,سيارات,7.50,100
+210,Mobiles,موبايلات,9.00,200
+220,Laptops,لابتوب,8.50,200
